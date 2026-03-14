@@ -1,0 +1,57 @@
+[
+    {
+        "id": 1,
+        "productId": 3,
+        "productName": "Orange Delight Pack",
+        "category": "fruits",
+        "refillAmount": 50,
+        "refillDate": "2026-02-20T10:30:00Z",
+        "refillBy": "Admin - Nivetha",
+        "stockBefore": 0,
+        "stockAfter": 50
+    },
+    {
+        "id": 2,
+        "productId": 6,
+        "productName": "Broccoli Head Fresh",
+        "category": "vegetables",
+        "refillAmount": 30,
+        "refillDate": "2026-02-22T14:15:00Z",
+        "refillBy": "Admin - Nivetha",
+        "stockBefore": 2,
+        "stockAfter": 32
+    },
+    {
+        "id": 3,
+        "productId": 9,
+        "productName": "Cheddar Cheese Block",
+        "category": "dairy",
+        "refillAmount": 20,
+        "refillDate": "2026-02-24T09:00:00Z",
+        "refillBy": "Admin - Nivetha",
+        "stockBefore": 1,
+        "stockAfter": 21
+    },
+    {
+        "id": 4,
+        "productId": 11,
+        "productName": "Croissants Pack",
+        "category": "bakery",
+        "refillAmount": 40,
+        "refillDate": "2026-02-26T11:45:00Z",
+        "refillBy": "Admin - Nivetha",
+        "stockBefore": 3,
+        "stockAfter": 43
+    },
+    {
+        "id": 5,
+        "productId": 19,
+        "productName": "Handwash Antibacterial",
+        "category": "household",
+        "refillAmount": 25,
+        "refillDate": "2026-02-27T08:30:00Z",
+        "refillBy": "Admin - Nivetha",
+        "stockBefore": 0,
+        "stockAfter": 25
+    }
+]

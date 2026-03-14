@@ -1,0 +1,287 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap');
+@import "tailwindcss";
+
+@layer base {
+  * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+
+  body {
+    font-family: 'Inter', sans-serif;
+    background-color: #f5f5f5;
+    color: #1c1c1c;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  .page-x {
+    padding-left: 1rem;
+    padding-right: 1rem;
+  }
+  @media (min-width: 640px) {
+    .page-x { padding-left: 1.5rem; padding-right: 1.5rem; }
+  }
+  @media (min-width: 1024px) {
+    .page-x { padding-left: 2rem; padding-right: 2rem; }
+  }
+}
+
+@layer utilities {
+
+  /* ─── BRAND COLORS ─────────────────────────────── */
+  /* Zepto Purple: #5b21b6  |  Zepto Pink CTA: #e91e8c */
+
+  /* ─── LOGO ─────────────────────────────────────── */
+  .zepto-logo {
+    font-family: 'Inter', sans-serif;
+    font-style: italic;
+    font-weight: 900;
+    color: #6d28d9;
+    font-size: 1.55rem;
+    letter-spacing: -1.5px;
+  }
+
+  /* ─── DELIVERY BADGE ───────────────────────────── */
+  .delivery-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    background: #6d28d9;
+    color: white;
+    font-size: 0.7rem;
+    font-weight: 700;
+    padding: 3px 8px;
+    border-radius: 20px;
+    letter-spacing: 0.02em;
+  }
+
+  /* ─── PRODUCT CARD ─────────────────────────────── */
+  .product-card {
+    border: 1px solid #ebebeb;
+    border-radius: 10px;
+    background: white;
+    transition: box-shadow 0.2s ease;
+    overflow: hidden;
+    position: relative;
+  }
+  .product-card:hover {
+    box-shadow: 0 2px 14px rgba(0,0,0,0.09);
+  }
+
+  /* ─── ADD BUTTON (Zepto: pink border, white bg) ── */
+  .btn-add-zepto {
+    border: 1.5px solid #e91e8c;
+    color: #e91e8c;
+    background: #ffffff;
+    font-weight: 700;
+    font-size: 0.78rem;
+    padding: 5px 16px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background 0.15s;
+    letter-spacing: 0.04em;
+  }
+  .btn-add-zepto:hover { background: #fff0f8; }
+
+  /* ─── QTY SELECTOR (Zepto: purple bg) ─────────── */
+  .qty-selector {
+    display: flex;
+    align-items: center;
+    background: #6d28d9;
+    border-radius: 8px;
+    overflow: hidden;
+    min-width: 90px;
+    justify-content: space-between;
+  }
+  .qty-btn {
+    color: white;
+    font-weight: 800;
+    font-size: 1.1rem;
+    padding: 4px 10px;
+    cursor: pointer;
+    background: transparent;
+    border: none;
+    line-height: 1;
+    transition: background 0.1s;
+  }
+  .qty-btn:hover { background: rgba(255,255,255,0.18); }
+  .qty-num {
+    color: white;
+    font-weight: 800;
+    font-size: 0.85rem;
+    min-width: 22px;
+    text-align: center;
+  }
+
+  /* ─── PRICE PILL (Zepto green tag) ────────────── */
+  .price-pill {
+    background: #0f8a2e;
+    color: white;
+    font-weight: 700;
+    font-size: 0.8rem;
+    padding: 2px 8px;
+    border-radius: 4px 0 0 4px;
+  }
+
+  /* ─── DISCOUNT BADGE ───────────────────────────── */
+  .discount-badge {
+    position: absolute;
+    top: 8px;
+    left: 8px;
+    background: #e8f5e9;
+    color: #1a7a34;
+    font-size: 0.62rem;
+    font-weight: 800;
+    padding: 2px 6px;
+    border-radius: 4px;
+    z-index: 2;
+    letter-spacing: 0.02em;
+  }
+
+  /* ─── LOW STOCK BADGE ──────────────────────────── */
+  .low-stock-badge {
+    position: absolute;
+    top: 8px;
+    right: 8px;
+    background: #fff3e0;
+    color: #d84315;
+    font-size: 0.6rem;
+    font-weight: 700;
+    padding: 2px 5px;
+    border-radius: 4px;
+    z-index: 2;
+  }
+
+  /* ─── CATEGORY TILE ─────────────────────────────── */
+  .category-tile {
+    background: white;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: all 0.15s;
+    overflow: hidden;
+    border: 1px solid #ebebeb;
+  }
+  .category-tile:hover {
+    border-color: #6d28d9;
+    box-shadow: 0 2px 12px rgba(109,40,217,0.12);
+    transform: translateY(-2px);
+  }
+
+  /* ─── NAV TABS ──────────────────────────────────── */
+  .nav-tab {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    padding: 10px 14px;
+    font-size: 0.82rem;
+    font-weight: 600;
+    color: #555;
+    cursor: pointer;
+    border-bottom: 2.5px solid transparent;
+    white-space: nowrap;
+    transition: all 0.15s;
+    text-decoration: none;
+  }
+  .nav-tab.active, .nav-tab:hover {
+    color: #6d28d9;
+    border-bottom-color: #6d28d9;
+  }
+
+  /* ─── PROMO BANNER ──────────────────────────────── */
+  .promo-banner {
+    border-radius: 16px;
+    overflow: hidden;
+    padding: 20px 22px;
+    position: relative;
+    min-height: 150px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+  }
+
+  /* ─── SECTION TITLE ─────────────────────────────── */
+  .section-title {
+    font-size: 1.05rem;
+    font-weight: 800;
+    color: #1c1c1c;
+  }
+
+  /* ─── ZEPTO GREEN OFFER STRIP ───────────────────── */
+  .offer-strip {
+    background: #e8f5e9;
+    border: 1px solid #c8e6c9;
+    border-radius: 8px;
+    padding: 8px 12px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 0.8rem;
+    color: #1b5e20;
+    font-weight: 600;
+  }
+
+  /* ─── CART ITEM CARD ─────────────────────────────── */
+  .cart-item-card {
+    background: white;
+    border-radius: 12px;
+    border: 1px solid #ebebeb;
+    overflow: hidden;
+  }
+
+  /* ─── CARD SHADOW ────────────────────────────────── */
+  .card-shadow { box-shadow: 0 1px 8px rgba(0,0,0,0.07); }
+
+  /* ─── SCROLLBAR HIDE ─────────────────────────────── */
+  .scrollbar-hide {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+  .scrollbar-hide::-webkit-scrollbar { display: none; }
+
+  /* ─── BTN BOUNCE ─────────────────────────────────── */
+  .btn-bounce { transition: transform 0.1s; }
+  .btn-bounce:active { transform: scale(0.94); }
+
+  /* ─── ANIMATIONS ─────────────────────────────────── */
+  .fade-in { animation: fadeIn 0.3s ease-out; }
+  @keyframes fadeIn {
+    from { opacity: 0; transform: translateY(5px); }
+    to   { opacity: 1; transform: translateY(0); }
+  }
+
+  .slide-up { animation: slideUp 0.22s ease-out; }
+  @keyframes slideUp {
+    from { opacity: 0; transform: translateY(10px); }
+    to   { opacity: 1; transform: translateY(0); }
+  }
+
+  .badge-pulse { animation: badgePulse 0.4s ease; }
+  @keyframes badgePulse {
+    0%,100% { transform: scale(1); }
+    50%      { transform: scale(1.45); }
+  }
+
+  /* ─── SKELETON SHIMMER ───────────────────────────── */
+  .skeleton-shimmer {
+    background: linear-gradient(90deg, #f0f0f0 0%, #f8f8f8 50%, #f0f0f0 100%);
+    background-size: 200% 100%;
+    animation: shimmer 1.5s infinite;
+  }
+  @keyframes shimmer {
+    0%   { background-position: -200% 0; }
+    100% { background-position:  200% 0; }
+  }
+
+  /* ─── SAVINGS ────────────────────────────────────── */
+  .savings-text {
+    color: #1a7a34;
+    font-size: 0.68rem;
+    font-weight: 700;
+  }
+
+  /* ─── GRADIENT BG ────────────────────────────────── */
+  .gradient-purple {
+    background: linear-gradient(135deg, #6d28d9, #a855f7);
+  }
+}
